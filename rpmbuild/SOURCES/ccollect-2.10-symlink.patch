@@ -1,0 +1,22 @@
+From 2ca7598593befc52bff6b51b330bbcf508e20387 Mon Sep 17 00:00:00 2001
+From: Jun Futagawa <jfut@integ.jp>
+Date: Wed, 25 Nov 2020 11:24:37 +0900
+Subject: [PATCH] Improve 'current' symlink to backup destinations
+
+---
+ ccollect | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/ccollect b/ccollect
+index 2deaa2d..8b8f9e5 100755
+--- a/ccollect
++++ b/ccollect
+@@ -868,7 +868,7 @@ while [ "${source_no}" -lt "${no_sources}" ]; do
+     latest_dir="$(ls -${TSORT}p1 "${ddir}" | grep '/$' | head -n 1)" || \
+         _exit_err "Failed to list content of ${ddir}."
+ 
+-    ln -snf "${ddir}${latest_dir}" "${ddir}current" || \
++    ln -snf "${ddir}/${latest_dir}" "${ddir}/current" || \
+         _exit_err "Failed to create 'current' symlink."
+ 
+     #

@@ -5,7 +5,8 @@ Release:        6%{?dist}
 URL:            https://www.nico.schottelius.org/software/ccollect
 Source0:        https://www.nico.schottelius.org/software/ccollect/download/%{name}-%{version}.tar.bz2
 Patch1:         ccollect-2.9-rsync3.patch
-Patch2:         https://code.ungleich.ch/ungleich-public/ccollect/commit/2ca7598593befc52bff6b51b330bbcf508e20387.patch
+# Patch2:         https://code.ungleich.ch/ungleich-public/ccollect/commit/2ca7598593befc52bff6b51b330bbcf508e20387.patch
+Patch2:         ccollect-2.10-symlink.patch
 
 License:        GPL-3
 Group:          Applications/System
