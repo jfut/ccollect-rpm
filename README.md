@@ -5,6 +5,28 @@
 
 [ccollect](https://www.nico.schottelius.org/software/ccollect/) RPM Packaging for RHEL, AlmaLinux, Rocky Linux, and other compatible distributions.
 
+## Installation
+
+Download an RPM package from the [Releases](https://github.com/jfut/ccollect-rpm/releases) page, or configure the RPM repository below on RHEL-compatible distributions.
+
+### Install with dnf-plugin-anyrepo
+
+First, install [dnf-plugin-anyrepo](https://github.com/jfut/dnf-plugin-anyrepo) by following its installation instructions.
+
+Next, import the RPM public signing key, add the repository, and install the package with `dnf`.
+
+```bash
+rpm --import https://raw.githubusercontent.com/jfut/ccollect-rpm/refs/heads/main/RPM-GPG-KEY-jfut-github
+dnf-anyrepo add https://github.com/jfut/ccollect-rpm
+dnf install ccollect
+```
+
+To upgrade the package, run:
+
+```bash
+dnf upgrade ccollect
+```
+
 ## Usage
 
 ```bash
