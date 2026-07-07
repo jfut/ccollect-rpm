@@ -1,7 +1,7 @@
 Summary:        (pseudo) incremental backup with different exclude lists using hardlinks and rsync
 Name:           ccollect
 Version:        2.10
-Release:        6%{?dist}
+Release:        7%{?dist}
 URL:            https://www.nico.schottelius.org/software/ccollect
 Source0:        https://www.nico.schottelius.org/software/ccollect/download/%{name}-%{version}.tar.bz2
 Patch1:         ccollect-2.9-rsync3.patch
@@ -75,6 +75,9 @@ rm -rf $RPM_BUILD_ROOT
 %dir %_sysconfdir/%name/sources
 
 %changelog
+* Tue Jul  7 2026 Jun Futagawa <jfut@integ.jp> 2.10-7
+- ci: automate signed rpm releases
+
 * Sun Jun  1 2025 Jun Futagawa <jfut@integ.jp> 2.10-6
 - Drop support for RHEL/CentOS 7
 - Add support for RHEL/AlmaLinux/Rocky Linux 10 (#5)
@@ -116,4 +119,3 @@ rm -rf $RPM_BUILD_ROOT
 - Add smart option parsing, including support for default values (John Lawless)
 - Updated and cleaned up documentation (Nico Schottelius)
 - Fixed bug "removal of current directory" in ccollect_delete_source.sh (Found by G????nter St????hr, fixed by Nico Schottelius)
-
