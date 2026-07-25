@@ -1,7 +1,7 @@
 # ccollect RPM Packaging
 
 [![Tag](https://img.shields.io/github/tag/jfut/ccollect-rpm.svg)](https://github.com/jfut/ccollect-rpm/releases)
-[![License](https://img.shields.io/badge/license-MIT-blue)](https://github.com/jfut/ccollect-rpm/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-GPLv3-blue)](https://github.com/jfut/ccollect-rpm/blob/main/LICENSE)
 
 [ccollect](https://www.nico.schottelius.org/software/ccollect/) RPM Packaging for RHEL, AlmaLinux, Rocky Linux, and other compatible distributions.
 
@@ -87,4 +87,4 @@ BUILD_HOSTNAME=el10.example.org ./build -d almalinux:10
 
 ## License
 
-MIT
+GPLv3

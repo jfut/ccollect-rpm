@@ -8,12 +8,12 @@ Patch1:         ccollect-2.9-rsync3.patch
 # Patch2:         https://code.ungleich.ch/ungleich-public/ccollect/commit/2ca7598593befc52bff6b51b330bbcf508e20387.patch
 Patch2:         ccollect-2.10-symlink.patch
 
-License:        GPL-3
+License:        GPL-3.0-or-later
 Group:          Applications/System
 Vendor:         Nico Schottelius <nico-ccollect@schottelius.org>
 BuildRoot:      %{_tmppath}/%{name}-%(id -un)
-BuildArch:	noarch
-Requires:	rsync
+BuildArch:      noarch
+Requires:       rsync
 
 %description
 Ccollect backups data from local and remote hosts to your local harddisk.
